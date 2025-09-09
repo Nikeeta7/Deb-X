@@ -1,0 +1,7 @@
+horizon,method,rmse_km,mae_km
+24,EKF/UKF,,
+24,Hybrid EKF+LSTM,,
+48,EKF/UKF,,
+48,Hybrid EKF+LSTM,,
+72,EKF/UKF,,
+72,Hybrid EKF+LSTM,,

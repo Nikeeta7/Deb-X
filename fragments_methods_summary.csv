@@ -1,0 +1,8 @@
+method,reentries,total,percent
+Baseline (no action),855,1200,71.25
+Δv Nudge (retrograde),855,1200,71.25
+Drag Sails,846,1200,70.50
+Laser Nudging,940,1200,78.33
+Electrodynamic Tethers,1068,1200,89.00
+Ion-beam Shepherds,983,1200,81.92
+Plasma Drag Sails,1197,1200,99.75

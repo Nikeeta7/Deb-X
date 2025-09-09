@@ -1,0 +1,2 @@
+run_utc,test_mode,satellites,conjunctions,intrusions,files
+2025-09-09 15:26:49,True,20,0,19,protected_risks_test.csv;conjunctions_with_pc_test.csv;protected_risks_timeline_test.png;protected_risks_orbits_test.png;summary_report_test.md

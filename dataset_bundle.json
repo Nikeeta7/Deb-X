@@ -1,0 +1,210 @@
+{
+    "tle_data": [
+        "CALSPHERE 1 catalog #900 epoch 2025-09-01 07:00:39 UTC",
+        "CALSPHERE 2 catalog #902 epoch 2025-09-01 07:16:44 UTC",
+        "LCS 1 catalog #1361 epoch 2025-09-01 04:09:18 UTC",
+        "TEMPSAT 1 catalog #1512 epoch 2025-09-01 04:28:59 UTC",
+        "CALSPHERE 4A catalog #1520 epoch 2025-09-01 03:06:57 UTC",
+        "OPS 5712 (P/L 160) catalog #2826 epoch 2025-09-01 05:25:17 UTC",
+        "LES-5 catalog #2866 epoch 2025-08-31 16:55:31 UTC",
+        "SURCAL 159 catalog #2872 epoch 2025-09-01 06:39:30 UTC",
+        "OPS 5712 (P/L 153) catalog #2874 epoch 2025-09-01 02:27:33 UTC",
+        "SURCAL 150B catalog #2909 epoch 2025-09-01 05:31:56 UTC",
+        "OPS 3811 (DSP 2) catalog #5204 epoch 2025-09-01 01:01:36 UTC",
+        "RIGIDSPHERE 2 (LCS 4) catalog #5398 epoch 2025-09-01 04:44:22 UTC",
+        "OSCAR 7 (AO-7) catalog #7530 epoch 2025-09-01 06:18:59 UTC",
+        "STARLETTE catalog #7646 epoch 2025-09-01 05:01:22 UTC",
+        "LAGEOS 1 catalog #8820 epoch 2025-08-31 20:28:54 UTC",
+        "OPS 8701 (DSP 10) catalog #13086 epoch 2025-08-31 19:39:16 UTC",
+        "PHASE 3B (AO-10) catalog #14129 epoch 2025-08-30 11:03:39 UTC",
+        "UOSAT 2 (UO-11) catalog #14781 epoch 2025-09-01 05:43:13 UTC",
+        "AJISAI (EGS) catalog #16908 epoch 2025-09-01 06:23:02 UTC",
+        "TDRS 3 catalog #19548 epoch 2025-09-01 03:47:56 UTC",
+        "COSMOS 1989 (ETALON 1) catalog #19751 epoch 2025-09-01 00:14:48 UTC",
+        "COSMOS 2024 (ETALON 2) catalog #20026 epoch 2025-08-31 15:08:22 UTC",
+        "FLTSATCOM 8 (USA 46) catalog #20253 epoch 2025-08-31 16:38:10 UTC",
+        "LUSAT (LO-19) catalog #20442 epoch 2025-09-01 06:11:00 UTC",
+        "HST catalog #20580 epoch 2025-09-01 04:28:31 UTC",
+        "SKYNET 4C catalog #20776 epoch 2025-08-31 23:02:53 UTC",
+        "USA 65 (DSP 15) catalog #20929 epoch 2025-08-31 20:09:39 UTC",
+        "TDRS 5 catalog #21639 epoch 2025-08-31 12:06:39 UTC",
+        "USA 75 (DSP 16) catalog #21805 epoch 2025-08-31 21:27:04 UTC",
+        "LAGEOS 2 catalog #22195 epoch 2025-08-26 05:32:33 UTC",
+        "TDRS 6 catalog #22314 epoch 2025-09-01 06:02:04 UTC",
+        "SCD 1 catalog #22490 epoch 2025-09-01 04:36:45 UTC",
+        "UFO 2 (USA 95) catalog #22787 epoch 2025-09-01 00:44:23 UTC",
+        "STELLA catalog #22824 epoch 2025-09-01 06:28:37 UTC",
+        "EYESAT A (AO-27) catalog #22825 epoch 2025-09-01 03:12:58 UTC",
+        "ITAMSAT (IO-26) catalog #22826 epoch 2025-09-01 03:05:16 UTC",
+        "USA 99 (MILSTAR-1 1) catalog #22988 epoch 2025-08-31 20:45:08 UTC",
+        "RADIO ROSTO (RS-15) catalog #23439 epoch 2025-09-01 06:07:48 UTC",
+        "UFO 4 (USA 108) catalog #23467 epoch 2025-08-31 15:08:41 UTC",
+        "TDRS 7 catalog #23613 epoch 2025-09-01 05:37:22 UTC",
+        "USA 115 (MILSTAR-1 2) catalog #23712 epoch 2025-08-31 22:19:07 UTC",
+        "POLAR catalog #23802 epoch 2025-08-31 10:30:15 UTC",
+        "INMARSAT 3-F1 catalog #23839 epoch 2025-09-01 03:15:20 UTC",
+        "USA 119 catalog #23893 epoch 2025-09-01 06:36:04 UTC",
+        "JAS-2 (FO-29) catalog #24278 epoch 2025-09-01 05:25:46 UTC",
+        "INMARSAT 3-F2 catalog #24307 epoch 2025-09-01 00:59:44 UTC",
+        "INMARSAT 3-F3 catalog #24674 epoch 2025-09-01 05:38:24 UTC",
+        "NAVSTAR 43 (USA 132) catalog #24876 epoch 2025-09-01 00:36:05 UTC",
+        "FORTE catalog #24920 epoch 2025-09-01 06:20:59 UTC",
+        "AMC-3 catalog #24936 epoch 2025-09-01 00:15:41 UTC"
+    ],
+    "space_weather": {
+        "kp_index": [
+            {
+                "time_tag": "2025-09-01T14:57:00",
+                "kp_index": 1,
+                "estimated_kp": 1.33,
+                "kp": "1P"
+            },
+            {
+                "time_tag": "2025-09-01T14:58:00",
+                "kp_index": 1,
+                "estimated_kp": 1.33,
+                "kp": "1P"
+            },
+            {
+                "time_tag": "2025-09-01T14:59:00",
+                "kp_index": 1,
+                "estimated_kp": 1.33,
+                "kp": "1P"
+            },
+            {
+                "time_tag": "2025-09-01T15:00:00",
+                "kp_index": 0,
+                "estimated_kp": 0.0,
+                "kp": "0Z"
+            },
+            {
+                "time_tag": "2025-09-01T15:01:00",
+                "kp_index": 0,
+                "estimated_kp": 0.0,
+                "kp": "0Z"
+            },
+            {
+                "time_tag": "2025-09-01T15:02:00",
+                "kp_index": 0,
+                "estimated_kp": 0.0,
+                "kp": "0Z"
+            },
+            {
+                "time_tag": "2025-09-01T15:03:00",
+                "kp_index": 0,
+                "estimated_kp": 0.0,
+                "kp": "0Z"
+            },
+            {
+                "time_tag": "2025-09-01T15:04:00",
+                "kp_index": 0,
+                "estimated_kp": 0.0,
+                "kp": "0Z"
+            },
+            {
+                "time_tag": "2025-09-01T15:05:00",
+                "kp_index": 0,
+                "estimated_kp": 0.0,
+                "kp": "0Z"
+            },
+            {
+                "time_tag": "2025-09-01T15:06:00",
+                "kp_index": 0,
+                "estimated_kp": 0.0,
+                "kp": "0Z"
+            }
+        ],
+        "solar_flux": [
+            {
+                "time_tag": "2025-07-25T17:00:00",
+                "frequency": 2800,
+                "flux": 148.0,
+                "reporting_schedule": "Morning",
+                "avg_begin_date": null,
+                "ninety_day_mean": null,
+                "rec_count": null
+            },
+            {
+                "time_tag": "2025-07-24T22:00:00",
+                "frequency": 2800,
+                "flux": 154.0,
+                "reporting_schedule": "Afternoon",
+                "avg_begin_date": null,
+                "ninety_day_mean": null,
+                "rec_count": null
+            },
+            {
+                "time_tag": "2025-07-24T20:00:00",
+                "frequency": 2800,
+                "flux": 156.0,
+                "reporting_schedule": "Noon",
+                "avg_begin_date": "2025-04-26T20:00:00",
+                "ninety_day_mean": 135.0,
+                "rec_count": 90
+            },
+            {
+                "time_tag": "2025-07-24T17:00:00",
+                "frequency": 2800,
+                "flux": 153.0,
+                "reporting_schedule": "Morning",
+                "avg_begin_date": null,
+                "ninety_day_mean": null,
+                "rec_count": null
+            },
+            {
+                "time_tag": "2025-07-23T22:00:00",
+                "frequency": 2800,
+                "flux": 147.0,
+                "reporting_schedule": "Afternoon",
+                "avg_begin_date": null,
+                "ninety_day_mean": null,
+                "rec_count": null
+            },
+            {
+                "time_tag": "2025-07-23T20:00:00",
+                "frequency": 2800,
+                "flux": 150.0,
+                "reporting_schedule": "Noon",
+                "avg_begin_date": "2025-04-25T20:00:00",
+                "ninety_day_mean": 135.0,
+                "rec_count": 90
+            },
+            {
+                "time_tag": "2025-07-23T17:00:00",
+                "frequency": 2800,
+                "flux": 146.0,
+                "reporting_schedule": "Morning",
+                "avg_begin_date": null,
+                "ninety_day_mean": null,
+                "rec_count": null
+            },
+            {
+                "time_tag": "2025-07-22T22:00:00",
+                "frequency": 2800,
+                "flux": 145.0,
+                "reporting_schedule": "Afternoon",
+                "avg_begin_date": null,
+                "ninety_day_mean": null,
+                "rec_count": null
+            },
+            {
+                "time_tag": "2025-07-22T20:00:00",
+                "frequency": 2800,
+                "flux": 145.0,
+                "reporting_schedule": "Noon",
+                "avg_begin_date": "2025-04-24T20:00:00",
+                "ninety_day_mean": 135.0,
+                "rec_count": 90
+            },
+            {
+                "time_tag": "2025-07-22T17:00:00",
+                "frequency": 2800,
+                "flux": 144.0,
+                "reporting_schedule": "Morning",
+                "avg_begin_date": null,
+                "ninety_day_mean": null,
+                "rec_count": null
+            }
+        ]
+    }
+}

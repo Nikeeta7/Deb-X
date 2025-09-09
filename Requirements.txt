@@ -1,0 +1,16 @@
+skyfield
+sgp4
+pandas
+matplotlib
+requests
+cartopy
+conda-forge 
+cartopy
+pymsis
+numpy 
+skyfield 
+pymsis
+scikit-learn
+tensorflow
+keras
+shap
